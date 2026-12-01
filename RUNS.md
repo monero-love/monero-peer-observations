@@ -10,12 +10,12 @@
 
 | Metric | Total |
 |---|---:|
-| Runs | 3 |
-| Partial runs | 3 |
-| Attempts | 224 |
-| Advertised endpoints | 15,590 |
-| **Completed comparisons** | **179** |
-| Inconclusive checks | 45 |
+| Runs | 4 |
+| Partial runs | 4 |
+| Attempts | 352 |
+| Advertised endpoints | 21,744 |
+| **Completed comparisons** | **275** |
+| Inconclusive checks | 77 |
 
 ### Findings
 
