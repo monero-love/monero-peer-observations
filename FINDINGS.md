@@ -1,5 +1,8 @@
 # Confirmed findings
 
-Updated 2026-12-01 UTC.
+**As of 2026-12-01 UTC**
 
-No confirmed findings as of this update.
+[Daily results](RUNS.md)
+
+> [!NOTE]
+> **No confirmed findings yet.**

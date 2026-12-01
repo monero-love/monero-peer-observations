@@ -1,15 +1,29 @@
 # Daily results
 
-Updated 2026-12-01 UTC.
-
-Counts are summed across runs. An advertised endpoint can appear in more than one run.
-
-| UTC date | Runs | Partial runs | Attempts | Advertised endpoints | Completed comparisons | Inconclusive | Initial mismatches | Reproduced mismatches | Known-list matches | New findings |
-|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| 2026-12-01 | 3 | 3 | 224 | 15,590 | 179 | 45 | 0 | 0 | 0 | 0 |
+**As of 2026-12-01 UTC**
 
 [Confirmed findings](FINDINGS.md)
 
-## Collection workflow
+## Latest results · 2026-12-01 UTC
 
-![Public peer discovery, comparison on one connection, independent verification, and ban-list review.](assets/collection-workflow.png)
+### Coverage
+
+| Metric | Total |
+|---|---:|
+| Runs | 3 |
+| Partial runs | 3 |
+| Attempts | 224 |
+| Advertised endpoints | 15,590 |
+| **Completed comparisons** | **179** |
+| Inconclusive checks | 45 |
+
+### Findings
+
+| Metric | Total |
+|---|---:|
+| Initial mismatches | 0 |
+| Reproduced mismatches | 0 |
+| Known-list matches | 0 |
+| **New findings** | **0** |
+
+Counts are summed across runs. An advertised endpoint can appear in more than one run.
