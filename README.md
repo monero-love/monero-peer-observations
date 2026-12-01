@@ -12,6 +12,8 @@ New findings are published to GitHub once per day. Dates use UTC.
 
 ## How we collect the data
 
+The collection uses **25 sensors**. A coordinator assigns each sensor endpoints from a shared queue. Each sensor opens outbound connections to its assigned peers and returns the advertised addresses, peer IDs, and check outcomes to the coordinator.
+
 1. **Discover peers.** The monitor starts with official Monero mainnet seeds and learns additional IP address and port pairs from peer lists advertised during Levin handshakes. It deduplicates those addresses and filters out private, reserved, and project-owned addresses. The current collection covers publicly reachable IPv4 peers.
 2. **Compare peer IDs.** The monitor sends `HANDSHAKE` and `PING` over the same TCP connection and compares the two peer IDs returned by the endpoint. A failed connection or an unusable response makes the check inconclusive.
 3. **Verify discrepancies independently.** A second observation from a different network repeats both checks. Each observation must show a mismatch within its own connection for the endpoint to qualify as a reproducible peer ID mismatch.
