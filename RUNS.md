@@ -1,29 +1,29 @@
 # Daily results
 
-**As of 2026-12-01 UTC**
+**As of 2026-12-02 UTC**
 
 [Confirmed findings](FINDINGS.md)
 
-## Latest results · 2026-12-01 UTC
+## Latest results · 2026-12-02 UTC
 
 ### Coverage
 
 | Metric | Total |
 |---|---:|
-| Runs | 4 |
-| Partial runs | 4 |
-| Attempts | 352 |
-| Advertised endpoints | 21,744 |
-| **Completed comparisons** | **275** |
-| Inconclusive checks | 77 |
+| Runs | 1 |
+| Partial runs | 1 |
+| Attempts | 128 |
+| Advertised endpoints | 11,406 |
+| **Completed comparisons** | **103** |
+| Inconclusive checks | 25 |
 
 ### Findings
 
 | Metric | Total |
 |---|---:|
 | Initial mismatches | 0 |
-| Reproduced mismatches | 0 |
-| Known-list matches | 0 |
+| Reproduced mismatches | 29 |
+| Known-list matches | 29 |
 | **New findings** | **0** |
 
 Counts are summed across runs.
@@ -45,3 +45,21 @@ Counts are summed across runs.
 - **Reproduced mismatches** counts endpoints where a separate check from an independent network also returned different IDs.
 - **Known-list matches** counts mismatching endpoints already covered by the community ban list, including its address ranges.
 - **New findings** counts reproduced mismatches absent from both the ban list and the project's prior findings.
+
+<details>
+
+<summary>Earlier daily results</summary>
+
+### Coverage
+
+| UTC date | Runs | Partial runs | Attempts | Advertised endpoints | Completed comparisons | Inconclusive checks |
+|---|---:|---:|---:|---:|---:|---:|
+| 2026-12-01 | 8 | 8 | 864 | 53,205 | 700 | 164 |
+
+### Findings
+
+| UTC date | Initial mismatches | Reproduced mismatches | Known-list matches | New findings |
+|---|---:|---:|---:|---:|
+| 2026-12-01 | 57 | 18 | 57 | 0 |
+
+</details>
