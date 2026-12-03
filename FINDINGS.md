@@ -1,8 +1,14 @@
 # Confirmed findings
 
-**As of 2026-12-02 UTC**
+**As of 2026-12-03 UTC**
 
 [Daily results](RUNS.md)
 
-> [!NOTE]
-> **No confirmed findings yet.**
+**2 confirmed endpoints** with reproducible peer ID mismatches.
+
+| Endpoint | Confirmed (UTC) | Classification | Ban-list snapshot |
+|---|---|---|---|
+| `69.17.52.1:18080` | 2026-12-02 | New port on previously observed IP | 2025-12-10[^snapshot-1] |
+| `69.17.52.1:18180` | 2026-12-02 | New port on previously observed IP | 2025-12-10[^snapshot-1] |
+
+[^snapshot-1]: Community ban-list snapshot from 2025-12-10. SHA-256 `07b136bb548b497e8125b48a2a501e933f50a43135cfc605e6e1935b45e5e407`.
