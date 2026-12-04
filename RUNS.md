@@ -10,20 +10,20 @@
 
 | Metric | Total |
 |---|---:|
-| Runs | 1 |
-| Partial runs | 1 |
-| Attempts | 128 |
-| Advertised endpoints | 12,845 |
-| **Completed comparisons** | **94** |
-| Inconclusive checks | 34 |
+| Runs | 16 |
+| Partial runs | 4 |
+| Attempts | 2,048 |
+| Advertised endpoints | 185,871 |
+| **Completed comparisons** | **1,371** |
+| Inconclusive checks | 677 |
 
 ### Findings
 
 | Metric | Total |
 |---|---:|
-| Initial mismatches | 40 |
-| Reproduced mismatches | 54 |
-| Known-list matches | 86 |
+| Initial mismatches | 454 |
+| Reproduced mismatches | 464 |
+| Known-list matches | 822 |
 | **New findings** | **0** |
 
 Counts are summed across runs.
@@ -36,8 +36,8 @@ Counts are summed across runs.
 - **Partial runs** counts cycles that produced results with a planned input or part of the coverage missing.
 - **Attempts** counts outbound connection attempts, including failed connections and repeat checks.
 - **Advertised endpoints** counts IP and port pairs learned from peer lists. Each pair is counted once per run and can appear in other runs.
-- **Completed comparisons** counts checks with usable peer IDs from both replies on one connection.
-- **Inconclusive checks** counts attempts that failed to connect or lacked a usable reply for one or both IDs.
+- **Completed comparisons** counts connections that returned all expected IDs or showed a mismatch before a later reply failed.
+- **Inconclusive checks** counts attempts that ended before a match or mismatch could be established.
 
 ### Findings
 
