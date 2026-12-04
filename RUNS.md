@@ -10,21 +10,21 @@
 
 | Metric | Total |
 |---|---:|
-| Runs | 16 |
+| Runs | 19 |
 | Partial runs | 4 |
-| Attempts | 2,048 |
-| Advertised endpoints | 185,871 |
-| **Completed comparisons** | **1,371** |
-| Inconclusive checks | 677 |
+| Attempts | 2,432 |
+| Advertised endpoints | 216,985 |
+| **Completed comparisons** | **1,585** |
+| Inconclusive checks | 847 |
 
 ### Findings
 
 | Metric | Total |
 |---|---:|
-| Initial mismatches | 454 |
-| Reproduced mismatches | 464 |
-| Known-list matches | 822 |
-| **New findings** | **0** |
+| Initial mismatches | 506 |
+| Reproduced mismatches | 551 |
+| Known-list matches | 950 |
+| **New findings** | **1** |
 
 Counts are summed across runs.
 
