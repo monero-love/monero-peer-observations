@@ -1,10 +1,10 @@
 # Confirmed findings
 
-**As of 2026-12-14 UTC**
+**As of 2026-12-15 UTC**
 
 [Daily results](RUNS.md)
 
-**6 confirmed endpoints** with reproducible peer ID mismatches.
+**7 confirmed endpoints** with reproducible peer ID mismatches.
 
 | Endpoint | Confirmed (UTC) | Classification | Ban-list snapshot | ASN | Provider |
 |---|---|---|---|---|---|
@@ -14,6 +14,7 @@
 | `69.17.52.1:18480` | 2026-12-04 | New port on previously observed IP | 2025-12-10[^snapshot-1] | AS401476 | SCNL&#45;1&#45;0001 &#45; Spruce Creek Networks LLC |
 | `69.17.52.1:18580` | 2026-12-04 | New port on previously observed IP | 2025-12-10[^snapshot-1] | AS401476 | SCNL&#45;1&#45;0001 &#45; Spruce Creek Networks LLC |
 | `69.17.52.1:18680` | 2026-12-04 | New port on previously observed IP | 2025-12-10[^snapshot-1] | AS401476 | SCNL&#45;1&#45;0001 &#45; Spruce Creek Networks LLC |
+| `69.17.52.1:18081` | 2026-12-14 | New port on previously observed IP | 2025-12-10[^snapshot-1] | AS401476 | SCNL&#45;1&#45;0001 &#45; Spruce Creek Networks LLC |
 
 ASN and provider identify the network announcing the address. [Routing data from IPtoASN](https://iptoasn.com/).
 
