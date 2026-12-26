@@ -1,29 +1,29 @@
 # Daily results
 
-**As of 2026-12-25 UTC**
+**As of 2026-12-26 UTC**
 
 [Confirmed findings](FINDINGS.md)
 
-## Latest results · 2026-12-25 UTC
+## Latest results · 2026-12-26 UTC
 
 ### Coverage
 
 | Metric | Total |
 |---|---:|
 | Runs | 1 |
-| Partial runs | 1 |
+| Partial runs | 0 |
 | Attempts | 128 |
-| Advertised endpoints | 13,095 |
-| **Completed comparisons** | **100** |
-| Inconclusive checks | 28 |
+| Advertised endpoints | 12,272 |
+| **Completed comparisons** | **87** |
+| Inconclusive checks | 41 |
 
 ### Findings
 
 | Metric | Total |
 |---|---:|
-| Initial mismatches | 100 |
+| Initial mismatches | 87 |
 | Reproduced mismatches | 0 |
-| Known-list matches | 0 |
+| Known-list matches | 87 |
 | **New findings** | **0** |
 
 Counts are summed across runs.
@@ -54,6 +54,7 @@ Counts are summed across runs.
 
 | UTC date | Runs | Partial runs | Attempts | Advertised endpoints | Completed comparisons | Inconclusive checks |
 |---|---:|---:|---:|---:|---:|---:|
+| 2026-12-25 | 48 | 14 | 6,144 | 576,552 | 4,105 | 2,039 |
 | 2026-12-24 | 48 | 6 | 6,144 | 561,221 | 3,991 | 2,153 |
 | 2026-12-23 | 48 | 4 | 6,144 | 523,481 | 3,500 | 2,644 |
 | 2026-12-22 | 48 | 4 | 6,144 | 600,770 | 4,433 | 1,711 |
@@ -83,6 +84,7 @@ Counts are summed across runs.
 
 | UTC date | Initial mismatches | Reproduced mismatches | Known-list matches | New findings |
 |---|---:|---:|---:|---:|
+| 2026-12-25 | 4,095 | 0 | 2,931 | 0 |
 | 2026-12-24 | 3,991 | 0 | 3,706 | 0 |
 | 2026-12-23 | 3,481 | 2 | 3,476 | 0 |
 | 2026-12-22 | 4,432 | 1 | 4,432 | 0 |
