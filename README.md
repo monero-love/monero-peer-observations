@@ -2,11 +2,15 @@
 
 Monero Love documents verified irregularities in the behavior of public Monero peers. The findings help node operators identify candidates for review against the community ban list. Who operates a peer and why requires separate evidence.
 
-New findings are published to GitHub once per day. Dates use UTC.
+The confirmed endpoint and comparison reports update daily. Passive observations are published separately as dated measurements. Dates use UTC.
 
-[Daily results](RUNS.md) · [Confirmed findings](FINDINGS.md)
+[Daily results](RUNS.md) · [Confirmed findings](FINDINGS.md) · [Passive observations](PASSIVE.md)
 
-## Collection workflow
+## Passive monitoring
+
+The first [passive comparison](PASSIVE.md) found one source address that reached 25 honeypot addresses and also connected inbound to a Monero node. The address already appeared in the confirmed findings. The node monitor had about an hour of history for that first comparison. See the [method and coverage limits](PASSIVE.md) before interpreting the counts.
+
+## Peer ID comparison workflow
 
 ![Discover public peers, compare peer IDs on one connection, repeat mismatches from an independent network, and check the ban list before publishing.](collection-workflow.png)
 
