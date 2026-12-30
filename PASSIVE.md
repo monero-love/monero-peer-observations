@@ -24,9 +24,19 @@ The observation periods differed. The honeypots covered a full day. The node mon
 Every five minutes the monitor compares records from the preceding 24 hours. An address qualifies for private review when both conditions hold, in either order.
 
 1. The same source IP completed TCP connections to port 18080 on at least two distinct honeypot public IPs. Multiple services behind one public address count once. The listeners send no Monero responses. Validation traffic and project-owned sources are excluded.
-2. A monitored Monero daemon reported that exact source address on an inbound connection. Outbound connections, advertised peers, shared subnets and matching peer IDs alone do not satisfy this condition.
+2. A monitored Monero node saw that exact source address in an inbound connection snapshot or sent it a successful handshake reply. Outbound connections, advertised peers, shared subnets and matching peer IDs alone do not satisfy this condition.
 
 Any completed TCP connection to a honeypot can count, including one with no payload. A Levin signature adds protocol context. It does not establish that a peer completed a Monero handshake. The comparison uses keyed address tags. Public summaries omit raw logs, node identifiers and previously unpublished source addresses.
+
+## Capturing short connections
+
+The first measurement above used snapshots. Later on December 30 we added continuous monitoring for successful Monero handshake replies on the node side. A peer can finish the handshake and disconnect before the next snapshot. Its reply timestamp can now enter the same 24-hour comparison.
+
+A local filter checks the response header on the P2P interface. The collector buffers public peer addresses and timestamps in memory for up to 30 minutes. The observer retrieves them with the regular snapshot and converts addresses to keyed tags. Repeated retrieval of the same observation does not add a new sighting. The event collector saves no packets or transaction data.
+
+This extends coverage for short sessions. It cannot count every TCP connection. A connection may close before a handshake completes. A header split across segments, a dropped packet or an interruption that outlasts the buffer can also leave a gap. Nodes with no public inbound P2P path do not supply public inbound IPs. We do not infer source addresses behind Tor or I2P. The five-minute comparison schedule is unchanged.
+
+In the first live check after deployment, the event feed recorded 17 distinct public IP addresses. Seven were absent from the inbound snapshots collected from the time of the first event through that check. This brief test measured additional coverage. It did not identify seven new suspects.
 
 ## Interpreting an overlap
 
